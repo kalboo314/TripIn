@@ -55,3 +55,10 @@ Deploy either way:
 
 ## Build status
 All 15 build-order steps complete; the app builds green for the iOS Simulator.
+
+# Screenshots
+<img width="396" height="800" alt="image" src="https://github.com/user-attachments/assets/d3f29f1d-e05c-41fd-926a-fc14f920b700" />
+<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/39b12271-548a-479f-b643-1e6b20818298" />
+<img width="399" height="800" alt="image" src="https://github.com/user-attachments/assets/41526136-4aed-479b-8ff8-ed1ef2cc3583" />
+
+
