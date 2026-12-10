@@ -1,0 +1,8 @@
+# Copy to local.properties (git-ignored) and fill in real keys.
+# Android Studio writes sdk.dir here automatically.
+OPENWEATHER_API_KEY=
+GOOGLE_PLACES_API_KEY=
+DEEPSEEK_API_KEY=
+# Optional: a key with "Maps SDK for Android" enabled. Defaults to GOOGLE_PLACES_API_KEY.
+# The itinerary/detail maps are hidden when no key is set.
+MAPS_API_KEY=

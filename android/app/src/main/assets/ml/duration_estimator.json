@@ -1,0 +1,90 @@
+{
+ "encoders": [
+  {
+   "input": "attraction_category",
+   "categories": [
+    "beach",
+    "cultural",
+    "indoor",
+    "outdoor",
+    "nature"
+   ]
+  },
+  {
+   "input": "user_pace",
+   "categories": [
+    "fast",
+    "relaxed",
+    "moderate"
+   ]
+  },
+  {
+   "input": "season",
+   "categories": [
+    "Summer",
+    "Spring",
+    "Autumn",
+    "Winter"
+   ]
+  },
+  {
+   "input": "attraction_size",
+   "categories": [
+    "large",
+    "medium",
+    "small"
+   ]
+  }
+ ],
+ "vectorizer": [
+  {
+   "column": "attraction_category",
+   "dims": 5
+  },
+  {
+   "column": "attraction_rating",
+   "dims": 1
+  },
+  {
+   "column": "crowd_level",
+   "dims": 1
+  },
+  {
+   "column": "user_pace",
+   "dims": 3
+  },
+  {
+   "column": "is_weekend",
+   "dims": 1
+  },
+  {
+   "column": "season",
+   "dims": 4
+  },
+  {
+   "column": "attraction_size",
+   "dims": 3
+  }
+ ],
+ "weights": [
+  0.0,
+  -1.4729512354211514,
+  -1.4993175124101321,
+  -1.0001492918149664,
+  -0.5068040375704306,
+  0.30353794010338786,
+  -0.004956557332044249,
+  0.0,
+  0.8073946876033019,
+  0.43493527195832427,
+  0.29588398853307596,
+  0.0,
+  -0.1964694974079956,
+  -0.3161884795765891,
+  -0.47614157902483967,
+  0.0,
+  0.03250424169961961,
+  0.02170143705059791
+ ],
+ "offset": 2.1980912940545068
+}

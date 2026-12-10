@@ -11,6 +11,10 @@ builds full-day itineraries, and offers AI-powered travel tips.
 - DeepSeek (`deepseek-chat`) agent with tool calling
 - CoreML tabular classifier for category recommendation
 
+## Android
+A native Kotlin + Jetpack Compose port lives in [`android/`](android/). Open that folder in
+Android Studio; setup steps are in [android/README.md](android/README.md).
+
 ## Setup
 1. Open the project in Xcode (create the `.xcodeproj` / SwiftUI App target).
 2. Add Swift Package dependency: `firebase-ios-sdk`

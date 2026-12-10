@@ -1,0 +1,15 @@
+# Secrets — never commit
+local.properties
+app/google-services.json
+
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
